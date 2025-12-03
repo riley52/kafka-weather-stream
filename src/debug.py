@@ -17,8 +17,6 @@ def main():
         value_deserializer=lambda v: report_pb2.Report.FromString(v),
     )
 
-    print("Debug consumer started; listening for messages on topic 'temperatures'...")
-
     # Loop forever over incoming messages
     for msg in consumer:
         report = msg.value        # this is a Report protobuf object
