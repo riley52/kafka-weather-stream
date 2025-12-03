@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message Report {
+  string date = 1;       // "YYYY-MM-DD"
+  double degrees = 2;    // max temperature
+  string station_id = 3; // e.g. "StationA"
+}
